@@ -2,10 +2,6 @@
 
 API Job Status
 =========
-_**All jobs require an API key for submission.**_
-
-_[[Click here to get an API key|http://dev.datamonkey.org/apiKey]]_
-
 
 Common API format
 ------------
