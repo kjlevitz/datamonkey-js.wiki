@@ -6,7 +6,7 @@ API Job Submission
 
 - _[[Click here to get an API key|http://datamonkey.org/apiKey]]_
 
-- _Request URL: http://dev.datamonkey.org/api/v1/submit_
+- _Request URL: http://datamonkey.org/api/v1/submit_
 
 Common API format
 ------------
