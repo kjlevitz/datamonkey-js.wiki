@@ -1,3 +1,5 @@
+![datamonkey_logo](https://www.datamonkey.org/assets/img/header-logo.svg)
+
 Datamonkey API
 =========
 Datamonkey's latest API will allow you to submit jobs via a POST request. This request will return a job ID which you can use to track your job's progress.
