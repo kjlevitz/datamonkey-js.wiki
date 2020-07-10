@@ -6,12 +6,12 @@ Available API Calls
 ------------
 **POST: /api/v1/submit**
 
-- Used to submit jobs. 
+- Used to submit jobs. [[More info|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit]]
 
 **GET: /api/v1/status** 
 
-- Used to get the status of a job.
+- Used to get the status of a job. [[More info|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status]]
 
 **GET: /api/v1/keyStatus** 
 
-- Used to get the status of an active API key.
+- Used to get the status of an active API key. [[More info|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status]]
