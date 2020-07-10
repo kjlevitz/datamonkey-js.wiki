@@ -6,7 +6,7 @@ Available API Calls
 ------------
 **POST: /api/v1/submit**
 
-- Used to submit jobs.
+- Used to submit jobs. 
 
 **GET: /api/v1/status** 
 
