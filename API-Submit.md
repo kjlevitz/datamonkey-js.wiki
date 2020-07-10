@@ -41,7 +41,7 @@ Example Reply:
 }
 ```
 
-bgm
+BGM
 ------------
 Example Body:
 ```
