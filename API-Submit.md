@@ -2,11 +2,11 @@
 
 API Job Submission
 =========
-_**All jobs require an API key for submission.**_
+- _**All jobs require an API key for submission.**_
 
-_[[Click here to get an API key|http://datamonkey.org/apiKey]]_
+- _[[Click here to get an API key|http://datamonkey.org/apiKey]]_
 
-_Request URL: http://dev.datamonkey.org/api/v1/submit_
+- _Request URL: http://dev.datamonkey.org/api/v1/submit_
 
 Common API format
 ------------
