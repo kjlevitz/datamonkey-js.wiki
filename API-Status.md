@@ -13,7 +13,7 @@ Response: JSON
 
 Get Status
 ------------
-- _Request URL: http://datamonkey.org/api/v1/status_
+- _Request URL: http://dev.datamonkey.org/api/v1/status_
 
 Example Body:
 ```
