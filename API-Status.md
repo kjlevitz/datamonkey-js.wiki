@@ -1,7 +1,11 @@
 ![datamonkey_logo](https://www.datamonkey.org/assets/img/header-logo.svg)
 
-API Job Status
+API Status Checking Methods
 =========
+- Get Job Status
+
+- Get API Key Status
+
 Get Job Status
 ------------
 
@@ -32,16 +36,13 @@ Example Reply:
 }
 ```
 
-API Key Status
-=========
-
-Get Job Status
+Get API Key Status
 ------------
 
 API format:
 
 ```
-Method: GET
+Method: POST
 Body: JSON
 Response: JSON
 ```
