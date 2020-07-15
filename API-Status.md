@@ -11,7 +11,7 @@ Body: JSON
 
 Response: JSON
 
-Get Status
+Get Job Status
 ------------
 - _Request URL: http://dev.datamonkey.org/api/v1/status_
 
@@ -30,5 +30,45 @@ Example Reply:
     "id": "5ef23c1f38c6edc2a03d2b10",
     "status": "completed",
     "url": "datamonkey.org/FEL/5ef23c1f38c6edc2a03d2b10"
+}
+```
+
+API Key Status
+=========
+
+Common API format
+------------
+Method: POST
+
+Body: JSON
+
+Response: JSON
+
+Get Job Status
+------------
+- _Request URL: http://dev.datamonkey.org/api/v1/keyinfo_
+
+Example Body:
+```
+{
+  "api_id": "Your API Key"
+}
+```
+
+Example Reply:
+```
+{
+    "_id": "Your API Key",
+    "__v": 3,
+    "associated_job_ids": [
+        "datamonkey.org/FEL/5f0f0d95ba5dd5a981b52fbb",
+        "datamonkey.org/FEL/5f0f0da7ba5dd5a981b52fd3",
+        "datamonkey.org/FEL/5f0f0da8ba5dd5a981b52feb"
+    ],
+    "job_remaining": 97,
+    "job_request_made": 3,
+    "job_request_limit": 100,
+    "expires": "2020-08-04T14:03:26.431Z",
+    "created": "2020-07-15T14:04:16.881Z"
 }
 ```
