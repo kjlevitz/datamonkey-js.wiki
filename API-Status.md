@@ -2,17 +2,16 @@
 
 API Job Status
 =========
-
-Common API format
-------------
-Method: GET
-
-Body: JSON
-
-Response: JSON
-
 Get Job Status
 ------------
+
+API format:
+```
+Method: GET
+Body: JSON
+Response: JSON
+```
+
 - _Request URL: http://dev.datamonkey.org/api/v1/status_
 
 Example Body:
@@ -36,16 +35,17 @@ Example Reply:
 API Key Status
 =========
 
-Common API format
-------------
-Method: POST
-
-Body: JSON
-
-Response: JSON
-
 Get Job Status
 ------------
+
+API format:
+
+```
+Method: GET
+Body: JSON
+Response: JSON
+```
+
 - _Request URL: http://dev.datamonkey.org/api/v1/keyinfo_
 
 Example Body:
