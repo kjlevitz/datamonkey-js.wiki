@@ -9,6 +9,8 @@ API Status Checking Methods
 Get Job Status
 ------------
 
+- _Request URL: http://dev.datamonkey.org/api/v1/status_
+
 API format:
 ```
 Method: GET
@@ -16,7 +18,6 @@ Body: JSON
 Response: JSON
 ```
 
-- _Request URL: http://dev.datamonkey.org/api/v1/status_
 
 Example Body:
 ```
@@ -39,6 +40,8 @@ Example Reply:
 Get API Key Status
 ------------
 
+- _Request URL: http://dev.datamonkey.org/api/v1/keyinfo_
+
 API format:
 
 ```
@@ -46,8 +49,6 @@ Method: POST
 Body: JSON
 Response: JSON
 ```
-
-- _Request URL: http://dev.datamonkey.org/api/v1/keyinfo_
 
 Example Body:
 ```
