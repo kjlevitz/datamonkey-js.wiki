@@ -15,3 +15,8 @@ Available API Calls
 
 - Used to get the status of a job.
 - [[More info|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status]]
+
+**POST: /api/v1/keyinfo **
+
+-Used to get status of an existing API Key
+- [[More info|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status]]
