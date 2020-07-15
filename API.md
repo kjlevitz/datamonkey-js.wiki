@@ -18,5 +18,5 @@ Available API Calls
 
 **POST: /api/v1/keyinfo**
 
--Used to get status of an existing API Key
+- Used to get status of an existing API Key
 - [[More info|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status]]
