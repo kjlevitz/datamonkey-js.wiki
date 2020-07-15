@@ -2,9 +2,11 @@
 
 API Status Checking Methods
 =========
-- Get Job Status
+Available Methods
+-------------
+- [[Get Job Status|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status#get-job-status]]
 
-- Get API Key Status
+- [[Get API Key Status|https://github.com/kjlevitz/datamonkey-js/wiki/API-Status#get-api-key-status]]
 
 Get Job Status
 ------------
