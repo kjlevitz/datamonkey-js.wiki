@@ -40,6 +40,64 @@ Supported Methods
 
 - [[SLAC|https://github.com/kjlevitz/datamonkey-js/wiki/API-Submit#slac]]
 
+Example Code
+------------
+
+<details><summary>Python</summary>
+<p>
+
+```python
+import requests
+URL = 'http://dev.datamonkey.org/api/v1/submit'
+BODY = {
+    'api_key': '5f0f0ce07f8b9099fb8895ab',
+    "method": "MEME",
+    "fastaLoc": "https://www.dropbox.com/s/dn8mcv02dte2mkj/Flu.fasta?dl=1",
+    "nwkLoc": "None",
+    "mail": "keviiinisnt@gmail.com",
+    "gencodeid": "Universal",
+    "fileExtension": "fasta"
+}
+req = requests.post(URL, json = BODY)
+data = req.json()
+print(data)
+```
+
+</p>
+</details>
+
+<details><summary>Javascript</summary>
+<p>
+
+* Requires Request
+* npm install request
+
+```Javascript
+var request = require("request");
+request(
+    {
+        method: 'POST',
+        uri: 'http://dev.datamonkey.org/api/v1/submit',
+        json: true,
+        body: {
+            api_key: "5f0f0ce07f8b9099fb8895ab",
+            method: "MEME",
+            fastaLoc: "https://www.dropbox.com/s/dn8mcv02dte2mkj/Flu.fasta?dl=1",
+            nwkLoc: "None",
+            mail: "email",
+            gencodeid: "Universal",
+            fileExtension: "fasta"
+        }
+    }, function (err, res, body) {
+        if(err){console.error('error:', err)};
+        console.log('statusCode:', res && res.statusCode);
+        console.log('body:', body);
+});
+```
+
+</p>
+</details>
+
 aBSREL
 ------------
 - Requires annotated NWK tree
