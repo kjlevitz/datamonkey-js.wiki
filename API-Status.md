@@ -33,9 +33,6 @@ print(data)
 <details><summary>Javascript</summary>
 <p>
 
-* Requires Request
-* npm install request
-
 ```Javascript
 var request = require("request");
 request(
