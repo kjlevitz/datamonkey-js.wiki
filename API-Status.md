@@ -82,6 +82,44 @@ Get API Key Status
 
 - _Request URL: http://dev.datamonkey.org/api/v1/keyinfo_
 
+Example Code:
+
+<details><summary>Python</summary>
+<p>
+
+```python
+import requests
+URL = 'http://datamonkey.org/api/v1/keyInfo'
+BODY = {'api_key': 'Your API Key'}
+req = requests.post(URL, json = BODY)
+data = req.json()
+print(data)
+```
+
+</p>
+</details>
+
+<details><summary>Javascript</summary>
+<p>
+
+```Javascript
+var request = require("request");
+request(
+    {
+        method: 'POST',
+        uri: 'http://datamonkey.org/api/v1/keyInfo',
+        json: true,
+        body: {api_key: "Your API Key"}
+    }, function (err, res, body) {
+        if(err){console.error('error:', err)};
+        console.log('statusCode:', res && res.statusCode);
+        console.log('body:', body);
+});
+```
+
+</p>
+</details>
+
 API format:
 
 ```
