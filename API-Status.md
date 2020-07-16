@@ -13,6 +13,47 @@ Get Job Status
 
 - _Request URL: http://dev.datamonkey.org/api/v1/status_
 
+Example Code:
+
+<details><summary>Python</summary>
+<p>
+
+```python
+import requests
+URL = 'http://datamonkey.org/api/v1/status'
+BODY = { 'method': 'FEL', 'id': '5ef23c1f38c6edc2a03d2b10'}
+req = requests.get(URL, json = BODY)
+data = req.json()
+print(data)
+```
+
+</p>
+</details>
+
+<details><summary>Javascript</summary>
+<p>
+
+* Requires Request
+* npm install request
+
+```Javascript
+var request = require("request");
+request(
+    {
+        method: 'GET',
+        uri: 'http://datamonkey.org/api/v1/status',
+        json: true,
+        body: {method: "FEL", id: "5ef23c1f38c6edc2a03d2b10"}
+    }, function (err, res, body) {
+        if(err){console.error('error:', err)};
+        console.log('statusCode:', res && res.statusCode);
+        console.log('body:', body);
+});
+```
+
+</p>
+</details>
+
 API format:
 ```
 Method: GET
