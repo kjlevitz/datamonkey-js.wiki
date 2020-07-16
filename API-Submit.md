@@ -48,13 +48,12 @@ Example Code
 
 ```python
 import requests
-URL = 'http://dev.datamonkey.org/api/v1/submit'
+URL = 'http://datamonkey.org/api/v1/submit'
 BODY = {
-    'api_key': '5f0f0ce07f8b9099fb8895ab',
+    'api_key': 'Your API Key',
     "method": "MEME",
-    "fastaLoc": "https://www.dropbox.com/s/dn8mcv02dte2mkj/Flu.fasta?dl=1",
-    "nwkLoc": "None",
-    "mail": "keviiinisnt@gmail.com",
+    "fastaLoc": "http://your file location",
+    "mail": "email",
     "gencodeid": "Universal",
     "fileExtension": "fasta"
 }
@@ -77,12 +76,12 @@ var request = require("request");
 request(
     {
         method: 'POST',
-        uri: 'http://dev.datamonkey.org/api/v1/submit',
+        uri: 'http://datamonkey.org/api/v1/submit',
         json: true,
         body: {
-            api_key: "5f0f0ce07f8b9099fb8895ab",
+            api_key: "Your API Key",
             method: "MEME",
-            fastaLoc: "https://www.dropbox.com/s/dn8mcv02dte2mkj/Flu.fasta?dl=1",
+            fastaLoc: "http://your file locaiton",
             nwkLoc: "None",
             mail: "email",
             gencodeid: "Universal",
