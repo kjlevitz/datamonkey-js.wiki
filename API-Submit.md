@@ -8,6 +8,8 @@ API Job Submission
 
 - _Request URL: http://dev.datamonkey.org/api/v1/submit_
 
+- For assistance in annotating NWK tree please see: [PhyloTree.Hyphy](http://phylotree.hyphy.org/)
+
 Common API format
 ------------
 Method: POST
